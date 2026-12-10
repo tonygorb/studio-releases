@@ -1,0 +1,88 @@
+{
+  "stable": null,
+  "beta": {
+    "assets": [
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/latest.json",
+        "digest": "sha256:6c2d36898d2f4450a57fdc88820d437455749890fef68dc0a672733ed708447f",
+        "name": "latest.json",
+        "size": 3646,
+        "updated_at": "2026-12-10T21:05:45Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/SHA256SUMS.txt",
+        "digest": "sha256:7786ff0d1ff782f61ebae0ea6b3aa397bf565e79529ef592531d4c5367c570c8",
+        "name": "SHA256SUMS.txt",
+        "size": 1004,
+        "updated_at": "2026-12-10T21:07:15Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/studio-0.1.0-beta.4-third-party-sources.tar",
+        "digest": "sha256:444cb60f4e0f73b3c41a7a6b50084ba0c654b56dfbfd06eacf0c95c6e12afb37",
+        "name": "studio-0.1.0-beta.4-third-party-sources.tar",
+        "size": 166072320,
+        "updated_at": "2026-12-10T21:06:56Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_aarch64.app.tar.gz",
+        "digest": "sha256:17dd92a4ac54a00fbfbd37681f500fc8c8ce9ab7af307f71ce38919299ff5b8e",
+        "name": "Studio_0.1.0-beta.4_aarch64.app.tar.gz",
+        "size": 86484054,
+        "updated_at": "2026-12-10T21:05:42Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_aarch64.app.tar.gz.sig",
+        "digest": "sha256:c6216000a68aeb7028315b3e7039cf4babce4974603bdbce460411bdfbede8a0",
+        "name": "Studio_0.1.0-beta.4_aarch64.app.tar.gz.sig",
+        "size": 432,
+        "updated_at": "2026-12-10T21:05:43Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_aarch64.dmg",
+        "digest": "sha256:185125825cdfb5d924cfdbf666b3ebdd10d1347a3b8e64d496da9a941add9ea2",
+        "name": "Studio_0.1.0-beta.4_aarch64.dmg",
+        "size": 84527316,
+        "updated_at": "2026-12-10T21:05:38Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_x64-setup.exe",
+        "digest": "sha256:50d3e1fe7532e7ff3f09a75fb1649de7177ec55cd04dd7563dc116dc5d098b44",
+        "name": "Studio_0.1.0-beta.4_x64-setup.exe",
+        "size": 57387915,
+        "updated_at": "2026-12-10T17:32:02Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_x64-setup.exe.sig",
+        "digest": "sha256:b305d5cf9c41656a601776025022badfd1ed3e34c669d0770843ca5e29bd4c7e",
+        "name": "Studio_0.1.0-beta.4_x64-setup.exe.sig",
+        "size": 452,
+        "updated_at": "2026-12-10T17:32:03Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_x64.app.tar.gz",
+        "digest": "sha256:82974b0f1d49aea25069ec6bdc24a2214e3d77d2f45166b5716cca9211af777e",
+        "name": "Studio_0.1.0-beta.4_x64.app.tar.gz",
+        "size": 89308034,
+        "updated_at": "2026-12-10T17:33:01Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_x64.app.tar.gz.sig",
+        "digest": "sha256:925fc93ea84ed1cfc9861a1fa9d7a76132b831a535a742a49c63f109af7f3289",
+        "name": "Studio_0.1.0-beta.4_x64.app.tar.gz.sig",
+        "size": 432,
+        "updated_at": "2026-12-10T17:33:02Z"
+      },
+      {
+        "browser_download_url": "https://github.com/tonygorb/studio-releases/releases/download/beta/Studio_0.1.0-beta.4_x64.dmg",
+        "digest": "sha256:ced84879c7671611ba5ac8bb153ba1639d09e78c2bdc1a168337e6128e6422dd",
+        "name": "Studio_0.1.0-beta.4_x64.dmg",
+        "size": 87628597,
+        "updated_at": "2026-12-10T17:32:56Z"
+      }
+    ],
+    "body": "Studio 0.1.0-beta.4, a closed test build. Download it, check it and open it the first time: https://tonygorb.github.io/studio-releases/\n\n## SHA-256\n\n```\n17dd92a4ac54a00fbfbd37681f500fc8c8ce9ab7af307f71ce38919299ff5b8e  Studio_0.1.0-beta.4_aarch64.app.tar.gz\nc6216000a68aeb7028315b3e7039cf4babce4974603bdbce460411bdfbede8a0  Studio_0.1.0-beta.4_aarch64.app.tar.gz.sig\n185125825cdfb5d924cfdbf666b3ebdd10d1347a3b8e64d496da9a941add9ea2  Studio_0.1.0-beta.4_aarch64.dmg\n50d3e1fe7532e7ff3f09a75fb1649de7177ec55cd04dd7563dc116dc5d098b44  Studio_0.1.0-beta.4_x64-setup.exe\nb305d5cf9c41656a601776025022badfd1ed3e34c669d0770843ca5e29bd4c7e  Studio_0.1.0-beta.4_x64-setup.exe.sig\n82974b0f1d49aea25069ec6bdc24a2214e3d77d2f45166b5716cca9211af777e  Studio_0.1.0-beta.4_x64.app.tar.gz\n925fc93ea84ed1cfc9861a1fa9d7a76132b831a535a742a49c63f109af7f3289  Studio_0.1.0-beta.4_x64.app.tar.gz.sig\nced84879c7671611ba5ac8bb153ba1639d09e78c2bdc1a168337e6128e6422dd  Studio_0.1.0-beta.4_x64.dmg\n6c2d36898d2f4450a57fdc88820d437455749890fef68dc0a672733ed708447f  latest.json\n444cb60f4e0f73b3c41a7a6b50084ba0c654b56dfbfd06eacf0c95c6e12afb37  studio-0.1.0-beta.4-third-party-sources.tar\n```\n",
+    "name": "Studio beta (0.1.0-beta.4)",
+    "published_at": "2026-11-02T22:07:12Z",
+    "tag_name": "beta"
+  }
+}
